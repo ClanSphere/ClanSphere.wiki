@@ -1,5 +1,4 @@
-EXTERNALS
---------------------------
+# Externals
 
 ClanSphere uses parts of the following Software:
 

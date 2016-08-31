@@ -1,5 +1,4 @@
-LICENSE
---------------------------
+# Lizenz/License
 
 ClanSphere 2011
 Copyright (c) 2003 - 2013, ClanSphere Project

@@ -1,21 +1,18 @@
 # ClanSphere 2010 - Funktionen
-- [HTML Funktionen](#html_func)
-- [Globale PHP Account Variablen](#global_php)
-- [SQL Functionen](#sql)
-  -   [cs\_sql\_connect()](#cs_sql_connect)
-  -   [cs\_sql\_count()](#cs_sql_count)
-  -   [cs\_sql\_delete()](#cs_sql_delete)
-  -   [cs\_sql\_escape()](#cs_sql_escape)
-  -   [cs\_sql\_insert()](#cs_sql_insert)
-  -   [cs\_sql\_insertid()](#cs_sql_insertid)
-  -   [cs\_sql\_option()](#cs_sql_option)
-  -   [cs\_sql\_query()](#cs_sql_query)
-  -   [cs\_sql\_select()](#cs_sql_select)
-  -   [cs\_sql\_update()](#cs_sql_update)
-  -   [cs\_sql\_version()](#cs_sql_version)
-
-**Weitere Hilfen**
--   [Liesmich](readme.htm)
+- [HTML Funktionen](#html-funktionen)
+- [SQL Functionen](#sql-funktionen)
+  -   [Sicherheitsleitfaden](#sicherheitsleitfaden)
+  -   [cs\_sql\_connect()](#cs_sql_connectarray-verbindungsdaten-int-test)
+  -   [cs\_sql\_count()](#cs_sql_countvar-datei-var-sql-tabellen-var-bedingungen-var-eindeutig-)
+  -   [cs\_sql\_delete()](#cs_sql_deletevar-datei-var-sql-tabellen-int-id-var-feldname)
+  -   [cs\_sql\_escape()](#cs_sql_escapevar-daten)
+  -   [cs\_sql\_insert()](#cs_sql_insert-var-datei-var-sql-tabelle-array-feldnamen-array-werte)
+  -   [cs\_sql\_insertid()](#cs_sql_insertid-var-datei)
+  -   [cs\_sql\_option()](#cs_sql_optionvar-datei-var-modul)
+  -   [cs\_sql\_query()](#cs_sql_queryvar-datei-var-anfrage)
+  -   [cs\_sql\_select()](#cs_sql_selectvar-datei-var-sql-tabellen-var-feldnamen-var-bedingungen-var-sortierung-int-anfang-int-anzahl)
+  -   [cs\_sql\_update()](#cs_sql_updatevar-datei-var-sql-tabelle-array-feldnamen-array-werte-int-id-var-bedingungen)
+  -   [cs\_sql\_version()](#cs_sql_versionvar-datei)
 
 ## HTML Funktionen
 ** Allgemeines zur Schreibweise und Hinweise**   
@@ -216,7 +213,7 @@ Als Resultat wären alle Squads vorhanden mit ihrer ID und dem Namen,
 rückwärts nach ihrem Namen sortiert.
 
 
-### ()cs\_sql\_update(var Datei, var SQL-Tabelle, array Feldnamen, array Werte, int ID, \[var \[Bedingungen\])
+### cs\_sql\_update(var Datei, var SQL-Tabelle, array Feldnamen, array Werte, int ID, \[var \[Bedingungen\])
 
 Als Datei wird im Regelfall nur \_\_FILE\_\_ übergeben, ein in PHP vordefinierter Wert der den Dateinamen weiterreicht um im Fehlerfall den Ursprung zu finden.
 
